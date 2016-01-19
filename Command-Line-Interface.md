@@ -25,6 +25,8 @@ create the following directory structure:
 
 ```
 counter
+├── config
+|   └── development.json -- Environment configuration
 ├── source
 │   └── Main.elm
 ├── stylesheets
