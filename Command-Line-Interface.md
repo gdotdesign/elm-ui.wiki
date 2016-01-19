@@ -14,8 +14,9 @@ Usage: elm-ui [options] [command]
 
   Options:
 
-    -h, --help     output usage information
-    -V, --version  output the version number
+    -h, --help       output usage information
+    -V, --version    output the version number
+    -e, --env [env]  Environment
 ```
 
 ### New <dir>
