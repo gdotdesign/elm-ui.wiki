@@ -5,6 +5,8 @@ You need to use this directory structure if you want to use the **[[cli|Command-
 
 ```
 project
+├── config
+|   └── development.json -- Environment configuration
 ├── source
 │   └── Main.elm -- The Main elm module
 ├── stylesheets
